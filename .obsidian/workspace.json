@@ -4,37 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "9eb7a390aa65ac57",
+        "id": "3a1c1830f6721b8c",
         "type": "tabs",
         "children": [
           {
-            "id": "48a8c740f74a614d",
+            "id": "8a1f1075344538aa",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Welcome.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Welcome"
-            }
-          }
-        ]
-      },
-      {
-        "id": "32cd30b2d34a0d20",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "215781586f2bc2c2",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -56,7 +36,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byCreatedTimeReverse",
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
@@ -185,8 +165,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "48a8c740f74a614d",
+  "active": "3b2aaaef5e13af50",
   "lastOpenFiles": [
+    "Version Control.md",
+    "Main Plan.md",
+    "Cpp.md",
+    "Unity.md",
+    "Problem Solving.md",
+    "GameRoadMap.pdf",
+    "Pasted image 20250831151448.jpg",
     "Welcome.md"
   ]
 }
